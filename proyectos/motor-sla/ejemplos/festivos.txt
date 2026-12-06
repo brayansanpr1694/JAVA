@@ -1,0 +1,4 @@
+# Fechas de muestra elegidas para el ejercicio. No es un calendario oficial.
+# Solo se usan si pasas --festivos o -Festivos.
+2026-12-08
+2026-12-25
